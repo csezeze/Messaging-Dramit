@@ -1,0 +1,32 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.vcd
+*.dcp
+*.rpt
+*.rpx
+*.xml
+*.html
+*.backup.*
+
+# Vivado project generated folders
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+
+# Optional generated output files
+*.bit
+*.bin
+*.ltx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
